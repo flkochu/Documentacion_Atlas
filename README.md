@@ -2,9 +2,9 @@
 
 Documentación técnica de **Atlas**, la plataforma omnidireccional de cuatro ruedas mecanum del sistema AGV multi-robot del Laboratorio de Mecatrónica de la Universidad Iberoamericana, proyecto de becarios del Prof. Huber Girón.
 
-**Ver la página:** https://flkochu.github.io/Documentacion-Atlas/
+**Ver la página:** https://flkochu.github.io/Documentacion_Atlas/
 
-![Página de documentación con el gemelo 3D de Atlas](img/vista-previa.png)
+![Página de documentación con el gemelo 3D de Atlas](vista-previa.png)
 
 ## Qué contiene
 
@@ -15,7 +15,7 @@ Documentación técnica de **Atlas**, la plataforma omnidireccional de cuatro ru
 - **Visión y localización** con ArUco (ID 1, DICT_6X6_50), homografía y la trampa del paralaje.
 - Control de navegación, comunicación MQTT, módulos de software, estado actual, lecciones aprendidas y hoja de ruta.
 
-![Gemelo 3D sin la placa del marcador](img/gemelo-3d.png)
+![Gemelo 3D sin la placa del marcador](gemelo-3d.png)
 
 ## Equipo
 
